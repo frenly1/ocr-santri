@@ -1,0 +1,13 @@
+/node_modules
+/vendor
+.env
+/storage/*.key
+/storage/app/public/uploads
+/public/build
+/public/hot
+
+npm-debug.log
+yarn-error.log
+
+.idea
+.vscode
